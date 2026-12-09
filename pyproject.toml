@@ -1,0 +1,11 @@
+[project]
+name = "python-code-samples-network"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "netmiko>=4.8.0",
+    "paramiko>=5.1.0",
+    "requests>=2.34.2",
+]
